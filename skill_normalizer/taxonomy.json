@@ -1,0 +1,654 @@
+{
+  "C": {
+    "aliases": ["C programming", "C language", "C/C++"],
+    "category": "Programming Languages",
+    "parent": "Technical Skills",
+    "domain": "Technical Skills"
+  },
+  "Teamwork": {
+    "aliases": ["team work", "collaboration", "team player", "cooperative"],
+    "category": "Soft Skills",
+    "parent": "Interpersonal Skills",
+    "domain": "Soft Skills"
+  },
+  "Leadership": {
+    "aliases": ["team leadership", "lead", "mentoring", "managing teams"],
+    "category": "Soft Skills",
+    "parent": "Interpersonal Skills",
+    "domain": "Soft Skills"
+  },
+  "Problem-Solving": {
+    "aliases": ["problem solving", "analytical thinking", "troubleshooting", "critical thinking"],
+    "category": "Soft Skills",
+    "parent": "Interpersonal Skills",
+    "domain": "Soft Skills"
+  },
+  "Communication": {
+    "aliases": ["verbal communication", "written communication", "presentation skills"],
+    "category": "Soft Skills",
+    "parent": "Interpersonal Skills",
+    "domain": "Soft Skills"
+  },
+  "Python": {
+    "aliases": [
+      "python3",
+      "py"
+    ],
+    "category": "Programming Languages",
+    "parent": "Technical Skills",
+    "domain": "Technical Skills"
+  },
+  "Java": {
+    "aliases": [
+      "java programming"
+    ],
+    "category": "Programming Languages",
+    "parent": "Technical Skills",
+    "domain": "Technical Skills"
+  },
+  "C++": {
+    "aliases": [
+      "cpp"
+    ],
+    "category": "Programming Languages",
+    "parent": "Technical Skills",
+    "domain": "Technical Skills"
+  },
+  "JavaScript": {
+    "aliases": [
+      "js"
+    ],
+    "category": "Programming Languages",
+    "parent": "Technical Skills",
+    "domain": "Technical Skills"
+  },
+  "TypeScript": {
+    "aliases": [
+      "ts"
+    ],
+    "category": "Programming Languages",
+    "parent": "Technical Skills",
+    "domain": "Technical Skills"
+  },
+  "HTML": {
+    "aliases": [
+      "html5"
+    ],
+    "category": "Web",
+    "parent": "Frontend",
+    "domain": "Technical Skills"
+  },
+  "CSS": {
+    "aliases": [
+      "css3"
+    ],
+    "category": "Web",
+    "parent": "Frontend",
+    "domain": "Technical Skills"
+  },
+  "React": {
+    "aliases": [
+      "reactjs",
+      "react.js"
+    ],
+    "category": "Frontend Frameworks",
+    "parent": "JavaScript Ecosystem",
+    "domain": "Technical Skills"
+  },
+  "Angular": {
+    "aliases": [
+      "angularjs"
+    ],
+    "category": "Frontend Frameworks",
+    "parent": "JavaScript Ecosystem",
+    "domain": "Technical Skills"
+  },
+  "Vue.js": {
+    "aliases": [
+      "vue"
+    ],
+    "category": "Frontend Frameworks",
+    "parent": "JavaScript Ecosystem",
+    "domain": "Technical Skills"
+  },
+  "Next.js": {
+    "aliases": [
+      "nextjs"
+    ],
+    "category": "Frontend Frameworks",
+    "parent": "React Ecosystem",
+    "domain": "Technical Skills"
+  },
+  "Node.js": {
+    "aliases": [
+      "nodejs"
+    ],
+    "category": "Backend",
+    "parent": "JavaScript Ecosystem",
+    "domain": "Technical Skills"
+  },
+  "Express.js": {
+    "aliases": [
+      "express"
+    ],
+    "category": "Backend Frameworks",
+    "parent": "Node Ecosystem",
+    "domain": "Technical Skills"
+  },
+  "Django": {
+    "aliases": [
+      "django framework"
+    ],
+    "category": "Backend Frameworks",
+    "parent": "Python Ecosystem",
+    "domain": "Technical Skills"
+  },
+  "Flask": {
+    "aliases": [
+      "flask python"
+    ],
+    "category": "Backend Frameworks",
+    "parent": "Python Ecosystem",
+    "domain": "Technical Skills"
+  },
+  "Spring Boot": {
+    "aliases": [
+      "spring"
+    ],
+    "category": "Backend Frameworks",
+    "parent": "Java Ecosystem",
+    "domain": "Technical Skills"
+  },
+  "SQL": {
+    "aliases": [
+      "structured query language"
+    ],
+    "category": "Databases",
+    "parent": "Technical Skills",
+    "domain": "Technical Skills"
+  },
+  "MySQL": {
+    "aliases": [],
+    "category": "Databases",
+    "parent": "SQL Databases",
+    "domain": "Technical Skills"
+  },
+  "PostgreSQL": {
+    "aliases": [
+      "postgres"
+    ],
+    "category": "Databases",
+    "parent": "SQL Databases",
+    "domain": "Technical Skills"
+  },
+  "MongoDB": {
+    "aliases": [
+      "mongo"
+    ],
+    "category": "NoSQL",
+    "parent": "Databases",
+    "domain": "Technical Skills"
+  },
+  "Redis": {
+    "aliases": [],
+    "category": "Caching",
+    "parent": "Databases",
+    "domain": "Technical Skills"
+  },
+  "NumPy": {
+    "aliases": [],
+    "category": "Data Science",
+    "parent": "Python Ecosystem",
+    "domain": "Technical Skills"
+  },
+  "Pandas": {
+    "aliases": [],
+    "category": "Data Science",
+    "parent": "Python Ecosystem",
+    "domain": "Technical Skills"
+  },
+  "Matplotlib": {
+    "aliases": [],
+    "category": "Data Visualization",
+    "parent": "Python Ecosystem",
+    "domain": "Technical Skills"
+  },
+  "Seaborn": {
+    "aliases": [],
+    "category": "Data Visualization",
+    "parent": "Python Ecosystem",
+    "domain": "Technical Skills"
+  },
+  "Scikit-learn": {
+    "aliases": [
+      "sklearn"
+    ],
+    "category": "Machine Learning",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "TensorFlow": {
+    "aliases": [
+      "tf"
+    ],
+    "category": "Deep Learning",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "PyTorch": {
+    "aliases": [],
+    "category": "Deep Learning",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "Keras": {
+    "aliases": [],
+    "category": "Deep Learning",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "OpenCV": {
+    "aliases": [
+      "cv2"
+    ],
+    "category": "Computer Vision",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "NLTK": {
+    "aliases": [],
+    "category": "NLP",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "spaCy": {
+    "aliases": [
+      "spacy"
+    ],
+    "category": "NLP",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "AWS": {
+    "aliases": [
+      "amazon web services"
+    ],
+    "category": "Cloud",
+    "parent": "Cloud Platforms",
+    "domain": "Technical Skills"
+  },
+  "Azure": {
+    "aliases": [
+      "microsoft azure"
+    ],
+    "category": "Cloud",
+    "parent": "Cloud Platforms",
+    "domain": "Technical Skills"
+  },
+  "Google Cloud": {
+    "aliases": [
+      "gcp"
+    ],
+    "category": "Cloud",
+    "parent": "Cloud Platforms",
+    "domain": "Technical Skills"
+  },
+  "Docker": {
+    "aliases": [],
+    "category": "DevOps",
+    "parent": "Containerization",
+    "domain": "Technical Skills"
+  },
+  "Kubernetes": {
+    "aliases": [
+      "k8s"
+    ],
+    "category": "DevOps",
+    "parent": "Containerization",
+    "domain": "Technical Skills"
+  },
+  "CI/CD": {
+    "aliases": [
+      "continuous integration"
+    ],
+    "category": "DevOps",
+    "parent": "Automation",
+    "domain": "Technical Skills"
+  },
+  "Jenkins": {
+    "aliases": [],
+    "category": "DevOps",
+    "parent": "CI/CD",
+    "domain": "Technical Skills"
+  },
+  "GitHub Actions": {
+    "aliases": [],
+    "category": "DevOps",
+    "parent": "CI/CD",
+    "domain": "Technical Skills"
+  },
+  "Git": {
+    "aliases": [],
+    "category": "Version Control",
+    "parent": "Developer Tools",
+    "domain": "Technical Skills"
+  },
+  "GitHub": {
+    "aliases": [],
+    "category": "Version Control",
+    "parent": "Developer Tools",
+    "domain": "Technical Skills"
+  },
+  "Linux": {
+    "aliases": [
+      "unix"
+    ],
+    "category": "OS",
+    "parent": "Technical Skills",
+    "domain": "Technical Skills"
+  },
+  "VS Code": {
+    "aliases": [
+      "vscode"
+    ],
+    "category": "IDE",
+    "parent": "Developer Tools",
+    "domain": "Technical Skills"
+  },
+  "Linear Regression": {
+    "aliases": [
+      "linear regression"
+    ],
+    "category": "Machine Learning",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "Logistic Regression": {
+    "aliases": [
+      "logistic regression"
+    ],
+    "category": "Machine Learning",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "Decision Trees": {
+    "aliases": [
+      "decision trees"
+    ],
+    "category": "Machine Learning",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "Random Forest": {
+    "aliases": [
+      "random forest"
+    ],
+    "category": "Machine Learning",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "Gradient Boosting": {
+    "aliases": [
+      "gradient boosting"
+    ],
+    "category": "Machine Learning",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "XGBoost": {
+    "aliases": [
+      "xgboost"
+    ],
+    "category": "Machine Learning",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "LightGBM": {
+    "aliases": [
+      "lightgbm"
+    ],
+    "category": "Machine Learning",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "CatBoost": {
+    "aliases": [
+      "catboost"
+    ],
+    "category": "Machine Learning",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "Clustering": {
+    "aliases": [
+      "clustering"
+    ],
+    "category": "Machine Learning",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "K-Means": {
+    "aliases": [
+      "k-means"
+    ],
+    "category": "Machine Learning",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "DBSCAN": {
+    "aliases": [
+      "dbscan"
+    ],
+    "category": "Machine Learning",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "PCA": {
+    "aliases": [
+      "pca"
+    ],
+    "category": "Machine Learning",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "Feature Engineering": {
+    "aliases": [
+      "feature engineering"
+    ],
+    "category": "Machine Learning",
+    "parent": "AI/ML",
+    "domain": "Technical Skills"
+  },
+  "AWS EC2": {
+    "aliases": [
+      "aws ec2"
+    ],
+    "category": "Cloud Services",
+    "parent": "AWS",
+    "domain": "Technical Skills"
+  },
+  "AWS S3": {
+    "aliases": [
+      "aws s3"
+    ],
+    "category": "Cloud Services",
+    "parent": "AWS",
+    "domain": "Technical Skills"
+  },
+  "AWS Lambda": {
+    "aliases": [
+      "aws lambda"
+    ],
+    "category": "Cloud Services",
+    "parent": "AWS",
+    "domain": "Technical Skills"
+  },
+  "AWS DynamoDB": {
+    "aliases": [
+      "aws dynamodb"
+    ],
+    "category": "Cloud Services",
+    "parent": "AWS",
+    "domain": "Technical Skills"
+  },
+  "AWS RDS": {
+    "aliases": [
+      "aws rds"
+    ],
+    "category": "Cloud Services",
+    "parent": "AWS",
+    "domain": "Technical Skills"
+  },
+  "AWS CloudWatch": {
+    "aliases": [
+      "aws cloudwatch"
+    ],
+    "category": "Cloud Services",
+    "parent": "AWS",
+    "domain": "Technical Skills"
+  },
+  "AWS IAM": {
+    "aliases": [
+      "aws iam"
+    ],
+    "category": "Cloud Services",
+    "parent": "AWS",
+    "domain": "Technical Skills"
+  },
+  "AWS VPC": {
+    "aliases": [
+      "aws vpc"
+    ],
+    "category": "Cloud Services",
+    "parent": "AWS",
+    "domain": "Technical Skills"
+  },
+  "Tailwind CSS": {
+    "aliases": [
+      "tailwind css"
+    ],
+    "category": "Frontend Tools",
+    "parent": "Web Development",
+    "domain": "Technical Skills"
+  },
+  "Bootstrap": {
+    "aliases": [
+      "bootstrap"
+    ],
+    "category": "Frontend Tools",
+    "parent": "Web Development",
+    "domain": "Technical Skills"
+  },
+  "Redux": {
+    "aliases": [
+      "redux"
+    ],
+    "category": "Frontend Tools",
+    "parent": "Web Development",
+    "domain": "Technical Skills"
+  },
+  "Webpack": {
+    "aliases": [
+      "webpack"
+    ],
+    "category": "Frontend Tools",
+    "parent": "Web Development",
+    "domain": "Technical Skills"
+  },
+  "Vite": {
+    "aliases": [
+      "vite"
+    ],
+    "category": "Frontend Tools",
+    "parent": "Web Development",
+    "domain": "Technical Skills"
+  },
+  "Babel": {
+    "aliases": [
+      "babel"
+    ],
+    "category": "Frontend Tools",
+    "parent": "Web Development",
+    "domain": "Technical Skills"
+  },
+  "Ansible": {
+    "aliases": [
+      "ansible"
+    ],
+    "category": "DevOps Tools",
+    "parent": "DevOps",
+    "domain": "Technical Skills"
+  },
+  "Terraform": {
+    "aliases": [
+      "terraform"
+    ],
+    "category": "DevOps Tools",
+    "parent": "DevOps",
+    "domain": "Technical Skills"
+  },
+  "Prometheus": {
+    "aliases": [
+      "prometheus"
+    ],
+    "category": "DevOps Tools",
+    "parent": "DevOps",
+    "domain": "Technical Skills"
+  },
+  "Grafana": {
+    "aliases": [
+      "grafana"
+    ],
+    "category": "DevOps Tools",
+    "parent": "DevOps",
+    "domain": "Technical Skills"
+  },
+  "ELK Stack": {
+    "aliases": [
+      "elk stack"
+    ],
+    "category": "DevOps Tools",
+    "parent": "DevOps",
+    "domain": "Technical Skills"
+  },
+  "SQLite": {
+    "aliases": [
+      "sqlite"
+    ],
+    "category": "Databases",
+    "parent": "Technical Skills",
+    "domain": "Technical Skills"
+  },
+  "Oracle DB": {
+    "aliases": [
+      "oracle db"
+    ],
+    "category": "Databases",
+    "parent": "Technical Skills",
+    "domain": "Technical Skills"
+  },
+  "Cassandra": {
+    "aliases": [
+      "cassandra"
+    ],
+    "category": "Databases",
+    "parent": "Technical Skills",
+    "domain": "Technical Skills"
+  },
+  "Neo4j": {
+    "aliases": [
+      "neo4j"
+    ],
+    "category": "Databases",
+    "parent": "Technical Skills",
+    "domain": "Technical Skills"
+  },
+  "Firebase": {
+    "aliases": [
+      "firebase"
+    ],
+    "category": "Databases",
+    "parent": "Technical Skills",
+    "domain": "Technical Skills"
+  }
+}
